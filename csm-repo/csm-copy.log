@@ -1,0 +1,23 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 13 March 2026 21:38:08
+   Source : C:\Users\boyar\Desktop\srit_project\
+     Dest : C:\Users\boyar\Desktop\srit_project\csm-repo\
+
+    Files : *.*
+	    
+ Exc Dirs : .git
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /NP /R:3 /W:10 
+
+------------------------------------------------------------------------------
+
+	                   2	C:\Users\boyar\Desktop\srit_project\
+	  *EXTRA File 		  664422	base1.pdf
+	  *EXTRA File 		  724292	base2.pdf
+	  *EXTRA File 		   2.5 m	base3.pdf
+	  *EXTRA File 		    3022	README.md
+	    New File  		       0	csm-copy.log

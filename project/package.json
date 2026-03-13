@@ -1,0 +1,17 @@
+{
+  "name": "srit-certificate-verification-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "blockchain"
+  ],
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:blockchain": "cd blockchain && npx hardhat node",
+    "dev": "echo \"Use dev:backend, dev:frontend, and dev:blockchain separately\""
+  }
+}
+
